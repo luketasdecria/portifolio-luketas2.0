@@ -1,0 +1,637 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Portfolio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">  
+
+  <style>
+    :root {
+      --bs-primary: #1ba616;
+      --bs-primary-rgb: 22, 166, 161;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .destaque {
+      color: var(--bs-primary);
+    }
+
+    .icone {
+      font-size: 28px;
+    }
+
+    .foto-perfil {
+      width: 280px;
+      height: 280px;
+      object-fit: cover;
+    }
+
+    .imagem-card {
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .progress {
+      height: 15px;
+    }
+
+    .trajetoria-recente {
+      border: 2px solid var(--bs-primary);
+    }
+  </style>
+
+</head>
+
+<body>
+
+
+
+<nav class="navbar navbar-expand-lg bg-body-tertiary shadow-sm sticky-top">
+  <div class="container">
+
+    <a class="navbar-brand fw-bold" href="#inicio">
+      Luketas<span class="destaque">2.0</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarMenu">
+
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+
+        <li class="nav-item">
+          <a class="nav-link" href="#inicio">Inicio</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#sobre">Sobre</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#skills">Skills</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#trajetoria">Trajetória</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#interesses">Interesses</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="btn btn-primary btn-sm px-3" href="#projetos">Projetos</a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<section id="inicio" class="py-5">
+  <div class="container">
+
+    <div class="row align-items-center">
+
+      <div class="col-md-6 mb-4">
+
+        <p class="text-secondary mb-1">Oi, eu sou o Lucas </p>
+
+        <h1 class="display-4 fw-bold">
+          Aprendendo a programar
+          <span class="destaque">um projeto por vez</span>
+        </h1>
+
+        <p class="lead text-secondary mt-3">
+          Faço o curso técnico de informática e esse site junta as coisas que fui fazendo nas aulas (e algumas em casa também).
+        </p>
+
+        <a href="#projetos" class="btn btn-primary btn-lg mt-3 me-2">
+          Ver projetos
+        </a>
+
+        <a href="#sobre" class="btn btn-outline-primary btn-lg mt-3">
+          Sobre mim
+        </a>
+
+      </div>
+
+      <div class="col-md-6 text-center">
+
+        <img src="https://raw.githubusercontent.com/luketasdecria/meu-portiflio2.0/refs/heads/main/IMG_3976.jpg"
+             class="img-fluid rounded shadow"
+             alt="eu">
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="bg-body-tertiary py-5">
+
+  <div class="container">
+
+    <div class="row text-center">
+
+      <div class="col-6 col-md-3 mb-3">
+        <h2 class="fw-bold destaque">8+</h2>
+        <p class="mb-0">tecnologias exploradas</p>
+      </div>
+
+      <div class="col-6 col-md-3 mb-3">
+        <h2 class="fw-bold destaque">8+</h2>
+        <p class="mb-0">tecnologias exploradas</p>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <h2 class="fw-bold destaque">8+</h2>
+        <p class="mb-0">tecnologias exploradas</p>
+      </div>
+
+      <div class="col-6 col-md-3">
+        <h2 class="fw-bold destaque">8+</h2>
+        <p class="mb-0">tecnologias exploradas</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="projetos" class="py-5">
+
+  <div class="container">
+
+    <h2 class="text-center fw-bold">Meus Projetos</h2>
+
+    <p class="text-center text-secondary mb-5">
+      não esta perfeito mas pelo menos eu tentei.
+    </p>
+
+    <div class="row g-4">
+
+      <div class="col-md-6 col-lg-4">
+
+        <div class="card h-100 shadow-sm">
+
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7jIigg_poobgPpZvI1eWZ3HKo7-TitS4y-xA13q4wAPzQFpyliqIos9Y&s=10" class="card-img-top imagem-card" alt="projeto">
+
+          <div class="card-body d-flex flex-column">
+
+            <div>
+              <span class="badge bg-warning text-dark">HTML</span>
+            </div>
+
+            <h5 class="card-title fw-bold mt-2"></h5>
+
+            <p class="card-text text-secondary">
+              site harry-potter
+            </p>
+
+            <div class="mt-auto">
+
+             <a href="https://luketasdecria.github.io/harry-potter/" target="_blank"
+               href="#" class="btn btn-primary btn-sm">ver site</a>
+
+
+
+                <a href="https://github.com/luketasdecria/harry-potter" target="_blank"
+               href="#" class="btn btn-outline-primary btn-sm">GitHub</a>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+
+
+      <div class="col-md-6 col-lg-4">
+
+        <div class="card h-100 shadow-sm">
+
+          <img src="https://raw.githubusercontent.com/luketasdecria/meu-portiflio2.0/refs/heads/main/Captura%20de%20tela%202026-12-13%20212012.png" class="card-img-top imagem-card" alt="loja">
+
+          <div class="card-body d-flex flex-column">
+
+            <div>
+              <span class="badge bg-primary">HTML</span>
+              <span class="badge bg-info text-dark">CSS</span>
+            </div>
+
+            <h5 class="card-title fw-bold mt-2">projeto formulario</h5>
+
+            <p class="card-text text-secondary">
+              Site cadastro pessoal
+            </p>
+
+            <div class="mt-auto">
+
+              <a href="https://luketasdecria.github.io/formulario-lucasdecria/" target="_blank"
+              href="#" class="btn btn-primary btn-sm">Ver site</a>
+
+
+              <a href="https://github.com/luketasdecria/formulario-lucasdecria" target="_blank"
+              href="#" class="btn btn-outline-primary btn-sm">GitHub</a>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+
+      <div class="col-md-6 col-lg-4">
+
+        <div class="card h-100 shadow-sm">
+
+          <img src="https://raw.githubusercontent.com/luketasdecria/projeto-luketas-2.0/refs/heads/main/Captura%20de%20tela%202026-12-13%20213031.png" class="card-img-top imagem-card" alt="pessoal">
+
+          <div class="card-body d-flex flex-column">
+
+            <div>
+              <span class="badge bg-secondary">html</span>
+              <span class="badge bg-success">css</span>
+            </div>
+
+            <h5 class="card-title fw-bold mt-2"> Meu Portfolio </h5>
+
+            <p class="card-text text-secondary">
+            meu primeiro site sobre mim usando html e css.
+            </p>
+
+            <div class="mt-auto">
+
+              <a href="https://luketasdecria.github.io/portifolio-do-luketasdecria/" target="_blank"
+               href="#" class="btn btn-primary btn-sm">Ver site</a>
+
+
+                <a href="https://github.com/luketasdecria/portifolio-do-luketasdecria" target="_blank"
+               href="#" class="btn btn-outline-primary btn-sm">GitHub</a>
+
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+ 
+<section id="sobre" class="py-5 bg-body-tertiary">
+
+  <div class="container">
+
+    <div class="row align-items-center">
+
+      <div class="col-lg-5 text-center mb-4">
+
+        <img src="https://raw.githubusercontent.com/luketasdecria/meu-portiflio2.0/refs/heads/main/IMG_4747.jpg"
+             class="img-fluid rounded-circle foto-perfil"
+             alt="minha foto">
+
+      </div>
+
+      <div class="col-lg-7">
+
+        <h2 class="fw-bold">Sobre mim</h2>
+
+        <p>
+          Tenho 16 anos e estudo Desenvolvimento de Sistemas. Comecei a mexer com programação por causa de jogos e acabei gostando.
+        </p>
+
+        <p class="text-secondary">
+          <psmall>Nas horas vagas: futebol, sair com os amigos, academia, ir a igreja e etc..</psmall>
+        </p>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="skills" class="py-5">
+
+  <div class="container">
+
+    <h2 class="text-center fw-bold mb-2">Minhas habilidades</h2>
+
+    <p class="text-center text-secondary mb-5">
+      Algumas tecnologias que estou aprendendo
+    </p>
+
+    <div class="row g-4">
+
+
+      <div class="col-md-6">
+
+        <div class="d-flex align-items-center gap-2 mb-2">
+          <i class="devicon-html5-plain colored icone"></i>
+          <strong>HTML</strong>
+          <span class="badge bg-primary">frontend</span>
+        </div>
+
+        <div class="progress">
+          <div class="progress-bar bg-primary" role="progressbar" style="width: 80%" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">80%</div>
+        </div>
+
+      </div>
+
+      <div class="col-md-6">
+
+        <div class="d-flex align-items-center gap-2 mb-2">
+          <i class="devicon-css3-plain colored icone"></i>
+          <strong>CSS</strong>
+          <span class="badge bg-primary">frontend</span>
+        </div>
+
+        <div class="progress">
+          <div class="progress-bar bg-primary" role="progressbar" style="width: 60%" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">60%</div>
+        </div>
+
+      </div>
+
+      <div class="col-md-6">
+
+        <div class="d-flex align-items-center gap-2 mb-2">
+          <i class="devicon-javascript-plain colored icone"></i>
+          <strong>JavaScript</strong>
+          <span class="badge bg-primary">frontend</span>
+        </div>
+
+        <div class="progress">
+          <div class="progress-bar bg-primary" role="progressbar" style="width: 45%" aria-valuenow="45" aria-valuemin="0" aria-valuemax="100">45%</div>
+        </div>
+
+      </div>
+
+      <div class="col-md-6">
+
+        <div class="d-flex align-items-center gap-2 mb-2">
+          <i class="devicon-bootstrap-plain colored icone"></i>
+          <strong>Bootstrap</strong>
+          <span class="badge bg-warning text-dark">design</span>
+        </div>
+
+        <div class="progress">
+          <div class="progress-bar bg-primary" role="progressbar" style="width: 70%" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">70%</div>
+        </div>
+
+      </div>
+
+      <div class="col-md-6">
+
+        <div class="d-flex align-items-center gap-2 mb-2">
+          <i class="devicon-php-plain colored icone"></i>
+          <strong>PHP</strong>
+          <span class="badge bg-success">backend</span>
+        </div>
+
+        <div class="progress">
+          <div class="progress-bar bg-primary" role="progressbar" style="width: 70%" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100">70%</div>
+        </div>
+
+      </div>
+
+      <div class="col-md-6">
+
+        <div class="d-flex align-items-center gap-2 mb-2">
+          <i class="devicon-mysql-plain colored icone"></i>
+          <strong>MySQL</strong>
+          <span class="badge bg-success">backend</span>
+        </div>
+
+        <div class="progress">
+          <div class="progress-bar bg-primary" role="progressbar" style="width: 80%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">80%</div>
+        </div>
+
+      </div>
+
+      <div class="col-md-6">
+
+        <div class="d-flex align-items-center gap-2 mb-2">
+          <i class="devicon-github-original icone"></i>
+          <strong>Git / GitHub</strong>
+          <span class="badge bg-secondary">outros</span>
+        </div>
+
+        <div class="progress">
+          <div class="progress-bar bg-primary" role="progressbar" style="width: 50%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">50%</div>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section id="trajetoria" class="py-5 bg-body-tertiary">
+
+  <div class="container">
+
+    <h2 class="text-center fw-bold mb-2">Minha trajetória</h2>
+
+    <p class="text-center text-secondary mb-5">
+      Um pouco da minha história na área de tecnologia
+    </p>
+
+    <div class="row g-4">
+
+      
+      <div class="col-md-6 col-lg-4">
+
+        <div class="card h-100 shadow-sm">
+
+          <div class="card-body">
+
+            <span class="badge bg-secondary mb-3">2025</span>
+
+            <h5 class="card-title fw-bold">
+              1: ano
+            </h5>
+
+            <p class="card-text text-secondary">
+              Entrei no curso técnico e fiz meu primeiro "Olá mundo", fiz um pouco de scratch, a introducao ao php e portugol fui comecando a conhecer mais o mundo da progamacao.
+            </p>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4">
+
+        <div class="card h-100 shadow-sm">
+
+          <div class="card-body">
+
+            <span class="badge bg-secondary mb-3">2026</span>
+
+            <h5 class="card-title fw-bold">
+              2: ano - atual
+            </h5>
+
+            <p class="card-text text-secondary">
+              Aprendi HTML, CSS, php e banco de dados fiz meus primeiros sites, projetos e etc..
+            </p>
+
+          </div>
+        </div>
+      </div>
+ 
+      <div class="col-md-6 col-lg-4">
+
+        <div class="card h-100 shadow-sm border-primary border-2">
+
+          <div class="card-body">
+
+            <span class="badge bg-success mb-3">2027 - logo logo </span>
+
+            <h5 class="card-title fw-bold">
+              3: ano
+            </h5>
+
+            <p class="card-text text-secondary">
+              esse foi um ano logo e bem cansativo mas aprendi bastante e melhorei coisas que antes tinha dificuldade espero que ano que vem seja maravilhoso com nossas materias e muitos mais o que aprender
+            </p>
+
+            <span class="badge bg-success">ainda a chegar</span>
+
+          </div>
+        </div>
+      </div>
+
+<section id="interesses" class="py-5">
+
+  <div class="container">
+
+    <h2 class="text-center fw-bold">
+      Além da programação
+    </h2>
+
+    <p class="text-center text-secondary mb-5">
+      Outras coisas que gosto de fazer no meu tempo livre
+    </p>
+
+    <div class="row g-4">
+
+      <div class="col-sm-6 col-lg-3">
+
+        <div class="card h-100 shadow-sm">
+
+          <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=600"
+               class="card-img-top imagem-card"
+               alt="futebol">
+
+          <div class="card-body">
+
+            <h5 class="card-title fw-bold">SPORTS</h5>
+
+            <p class="card-text text-secondary">
+              Meu esporte preferido e futebol mas tambem jogo outros esportes alem de futebol como basquete e volei
+            </p>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-3">
+
+        <div class="card h-100 shadow-sm">
+
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrJ4oj_-owcLVygkhz0K9b7e1eht3p9V8rjOLjaAe3jVI0k3lmY-PauuPg&s=10"
+               class="card-img-top imagem-card"
+               alt="Minecraft">
+
+          <div class="card-body">
+
+            <h5 class="card-title fw-bold">JOGOS</h5>
+
+            <p class="card-text text-secondary">
+              Gosto de jogar varios jogos sao eles: efootball, fre fire , braw star.
+            </p>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-3">
+
+        <div class="card h-100 shadow-sm">
+
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600"
+               class="card-img-top imagem-card"
+               alt="filmes e séries">
+
+          <div class="card-body">
+
+            <h5 class="card-title fw-bold">Séries/filmes</h5>
+
+            <p class="card-text text-secondary">
+              Nas horas vagas gosto de assistir gosto muito da serie do mentalista e roud 6. De filme eu gosto de panico
+            </p>
+
+          </div>
+        </div>
+      </div>
+
+      <div class="col-sm-6 col-lg-3">
+
+        <div class="card h-100 shadow-sm">
+
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=600"
+               class="card-img-top imagem-card"
+               alt="tecnologia">
+
+          <div class="card-body">
+
+            <h5 class="card-title fw-bold">progamacao</h5>
+
+            <p class="card-text text-secondary">
+              Gosto de conhecer novas tecnologias a minha favorita e php 
+            </p>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+ 
+<footer class="bg-dark text-white text-center py-4">
+
+  <p class="mb-1">
+    Feito por Luketas
+  </p>
+
+  <a href="#" class="text-white me-3">
+    <i class="devicon-github-original"></i> GitHub
+  </a>
+
+</footer>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+</body>
+</html>
